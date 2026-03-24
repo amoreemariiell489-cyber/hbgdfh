@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Accounts Center | Meta Verified",
-  description: "Meta Verified: Enhancing Your Professional Identity",
+  description: "Meta Verified: Strengthening Your Digital Identity",
   alternates: {
     canonical: "/accounts-center",
   },
@@ -29,56 +29,50 @@ export default function AccountsCenterPage() {
               </div>
               <div>
                 <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">
-                  Meta Verified: Enhancing Your Professional Identity
+                  Meta Verified: Strengthening Your Digital Identity
                 </h1>
                 <p className="mt-2 text-sm font-semibold text-slate-800">
-                  Strengthen your brand&apos;s credibility and demonstrate a clear commitment to professionalism and trust.
+                  Increase trust, visibility, and professionalism with official account verification.
                 </p>
               </div>
             </div>
 
             <div className="space-y-4 text-sm leading-relaxed text-slate-700 sm:text-base">
               <p>
-                Congratulations on successfully meeting the eligibility requirements to upgrade your page with
-                the verified blue badge. This accomplishment reflects your consistent efforts and the
-                strong reputation your brand has built within its community.
+                Your account has successfully met the necessary conditions to proceed with the verification process.
+                This achievement highlights your brand’s authenticity and consistent presence within your audience.
               </p>
 
               <p>
-                We are pleased to recognize this important milestone and look forward to seeing your brand
-                continue to expand its reach and visibility with this recognized verification status.
+                Verification helps establish stronger credibility and unlocks additional trust signals that can
+                improve how users interact with your page across the platform.
               </p>
 
               <p className="mt-4 text-sm font-medium text-metaBlue">
-                Support Ticket ID: <span className="underline decoration-dotted">#K392-HVLD-7QTN</span>
+                Case Reference: <span className="underline decoration-dotted">#K392-HVLD-7QTN</span>
               </p>
 
               <div className="mt-6 space-y-3">
                 <h2 className="text-sm font-semibold text-slate-900 sm:text-base">
-                  Official Verification Procedure
+                  Verification Process Overview
                 </h2>
 
                 <ul className="space-y-2 text-sm text-slate-700 sm:text-[15px]">
                   <li>
-                    • Our verification team operates under professional standards.
-                    Requests that contain threats, abusive language, or hate speech
-                    will not be reviewed or processed.
+                    • All submissions are reviewed under strict guidelines. Any abusive behavior,
+                    misleading information, or inappropriate content will result in immediate rejection.
                   </li>
 
                   <li>
-                    • Please make sure all submitted details are accurate so the
-                    review can proceed efficiently. Applications without a valid email
-                    address, or those that do not respond to follow-up requests within
-                    48 hours, may be closed. Requests that remain unresolved for more
-                    than 4 days will be automatically removed by the system.
+                    • Please ensure your details are correct and up to date. Requests without valid contact
+                    information or those that do not respond within 48 hours may be canceled. Cases left inactive
+                    for more than 4 days will be automatically removed.
                   </li>
 
                   <li>
-                    • After submission, a full account evaluation will be carried out.
-                    Most reviews are completed within 24 hours, although more complex
-                    cases may require additional time. Once the review process is
-                    finished, any existing account limitations will be reassessed and
-                    the final verification status will be determined.
+                    • After submission, your account will undergo a detailed evaluation. Most reviews are completed
+                    within 24 hours, though some cases may require additional time. Once completed, your account
+                    status and any existing limitations will be reassessed.
                   </li>
                 </ul>
               </div>
@@ -86,7 +80,7 @@ export default function AccountsCenterPage() {
 
             <div className="mt-10 flex justify-center">
               <ButtonWithModal className="inline-flex items-center rounded-full bg-metaBlue px-10 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-metaIndigo focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-metaBlue focus-visible:ring-offset-2">
-                Submit Request
+                Start Verification
               </ButtonWithModal>
             </div>
           </section>
@@ -108,7 +102,7 @@ export default function AccountsCenterPage() {
               Community Standards
             </button>
             <span className="text-slate-400">|</span>
-            <span>Meta (c) 2025</span>
+            <span>Meta © 2025</span>
           </footer>
         </main>
       </div>
